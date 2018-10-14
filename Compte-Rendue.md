@@ -1,0 +1,3 @@
+Welcome to the projet-echec-et-pat wiki!
+Chacun devra remplir et completer sa partie,
+ses erreur les correction que chacun a apporter ect....
